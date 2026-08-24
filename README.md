@@ -14,7 +14,7 @@ S7 首批补全了主动定理与遗物的机制反馈：角平分线转移、�
 
 ## 环境
 
-- Godot：`D:\ximu\godot\Godot_v4.6.2-stable_mono_win64.exe`
+- Godot：4.6.2 .NET（建议将 Godot 命令加入 PATH）
 - 引擎：`4.6.2.stable.mono.official.71f334935`
 - C#：`.NET 8`
 
@@ -23,14 +23,14 @@ S7 首批补全了主动定理与遗物的机制反馈：角平分线转移、�
 ```powershell
 dotnet build .\TriangleBrawl.sln --no-restore
 dotnet test .\TriangleBrawl.sln --no-restore
-& 'D:\ximu\godot\Godot_v4.6.2-stable_mono_win64.exe' --headless --path .\game --scene res://scenes/shooter_sandbox_smoke_test.tscn
-& 'D:\ximu\godot\Godot_v4.6.2-stable_mono_win64.exe' --headless --path .\game --scene res://scenes/battle_session_smoke_test.tscn
+godot --headless --path .\game --scene res://scenes/shooter_sandbox_smoke_test.tscn
+godot --headless --path .\game --scene res://scenes/battle_session_smoke_test.tscn
 ```
 
 ## 运行
 
 ```powershell
-& 'D:\ximu\godot\Godot_v4.6.2-stable_mono_win64.exe' --path .\game
+godot --path .\game
 ```
 
 - `WASD`：移动
